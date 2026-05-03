@@ -12,16 +12,16 @@ export default function Footer() {
         </div>
 
         <div className="flex space-x-6">
-          <a href="https://github.com/ameturebi" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+          <a href="https://github.com/entuelias" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
             <Github size={20} />
           </a>
-          <a href="https://www.linkedin.com/in/ekram-shemsu-issa" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+          <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
             <Linkedin size={20} />
           </a>
-          <a href="https://t.me/ameturebi" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+          <a href="https://t.me/binteluzz" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
             <Send size={20} />
           </a>
-          <a href="mailto:ekramshemsuissa@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+          <a href="mailto:intuelias07@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
             <Mail size={20} />
           </a>
         </div>

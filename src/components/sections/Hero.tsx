@@ -54,7 +54,7 @@ export default function Hero() {
       >
         <motion.div variants={itemVariants} className="mb-4">
           <span className="inline-block py-1 px-3 rounded-full bg-primary/20 text-primary-foreground text-sm font-medium mb-4 shadow-sm border border-primary/20">
-            Hi there, I'm Ekram
+            Hi there, I'm Entisar
           </span>
         </motion.div>
         

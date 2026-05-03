@@ -10,7 +10,7 @@ export default function Projects() {
       description: "A comprehensive digital library system and personal portfolio for authors. Features book management, detailed author profiles, and an elegant reading interface.",
       image: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80",
       tags: ["React", "Node.js", "MongoDB", "Tailwind CSS"],
-      github: "https://github.com/ameturebi/DigitalLibrarySystemAndPortifolio",
+      github: "https://github.com/entuelias/DigitalLibrarySystemAndPortfolio",
       demo: "https://digital-library-system-and-portifol.vercel.app/"
     },
     {

@@ -18,7 +18,7 @@ export default function Contact() {
     const formData = new FormData(form);
 
     try {
-      const response = await fetch("https://formsubmit.co/ajax/ekramshemsuissa@gmail.com", {
+      const response = await fetch("https://formsubmit.co/ajax/intuelias07@gmail.com", {
         method: "POST",
         headers: {
           'Accept': 'application/json'
@@ -65,7 +65,7 @@ export default function Contact() {
               </motion.div>
             )}
             
-            <form onSubmit={handleSubmit} action="https://formsubmit.co/ekramshemsuissa@gmail.com" method="POST" className="space-y-6 mt-6">
+            <form onSubmit={handleSubmit} action="https://formsubmit.co/intuelias07@gmail.com" method="POST" className="space-y-6 mt-6">
               {/* Formsubmit configuration (optional but good practice) */}
               <input type="hidden" name="_subject" value="New Contact Form Submission - Portfolio!" />
               <input type="hidden" name="_captcha" value="false" />
