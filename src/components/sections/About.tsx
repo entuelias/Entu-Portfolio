@@ -1,6 +1,11 @@
 import { motion } from "framer-motion"
+import { Button } from "@/components/ui/Button"
+import { FileText, Download } from "lucide-react"
 
 export default function About() {
+  const cvLink = "https://docs.google.com/document/d/1uDBLTDQsOPFqwaRFLrVl5_KNh8vEqO1JQu-pUwY-9eY/edit?tab=t.0";
+  const pdfLink = "https://docs.google.com/document/d/1uDBLTDQsOPFqwaRFLrVl5_KNh8vEqO1JQu-pUwY-9eY/export?format=pdf";
+
   return (
     <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto relative z-10">
       <motion.div
@@ -31,6 +36,21 @@ export default function About() {
           <p className="text-lg text-muted-foreground leading-relaxed">
             I consider myself a consistent self-learner with a disciplined work ethic, highly committed to continuous skill improvement and structured planning. From designing clean backend architectures to building responsive frontends, I love turning ideas into high-quality digital experiences.
           </p>
+          
+          <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-4">
+            <a href={cvLink} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
+              <Button className="w-full rounded-full gap-2 group shadow-md shadow-primary/20">
+                <FileText className="w-4 h-4 group-hover:scale-110 transition-transform" />
+                View CV
+              </Button>
+            </a>
+            <a href={pdfLink} className="w-full sm:w-auto">
+              <Button variant="outline" className="w-full rounded-full gap-2 group border-primary/20 hover:bg-primary/5">
+                <Download className="w-4 h-4 group-hover:translate-y-0.5 transition-transform" />
+                Download PDF
+              </Button>
+            </a>
+          </div>
         </div>
       </motion.div>
     </section>
