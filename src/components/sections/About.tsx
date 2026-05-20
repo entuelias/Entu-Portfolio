@@ -3,8 +3,8 @@ import { Button } from "@/components/ui/Button"
 import { FileText, Download } from "lucide-react"
 
 export default function About() {
-  const cvLink = "https://docs.google.com/document/d/1uDBLTDQsOPFqwaRFLrVl5_KNh8vEqO1JQu-pUwY-9eY/edit?tab=t.0";
-  const pdfLink = "https://docs.google.com/document/d/1uDBLTDQsOPFqwaRFLrVl5_KNh8vEqO1JQu-pUwY-9eY/export?format=pdf";
+  const cvLink = "https://flowcv.com/resume/519bg87gmvq4";
+  const pdfLink = "/Entisar-Elias-FlowCV-Resume-1.pdf";
 
   return (
     <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto relative z-10">
@@ -44,7 +44,7 @@ export default function About() {
                 View CV
               </Button>
             </a>
-            <a href={pdfLink} className="w-full sm:w-auto">
+            <a href={pdfLink} download="Entisar_Elias_CV.pdf" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
               <Button variant="outline" className="w-full rounded-full gap-2 group border-primary/20 hover:bg-primary/5">
                 <Download className="w-4 h-4 group-hover:translate-y-0.5 transition-transform" />
                 Download PDF
